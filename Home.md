@@ -15,4 +15,10 @@ git rebase main
 git push --force
 ```
 
+```
+docker-compose up          #- start docker
+docker-compose down    #  stop docker
+docker-compose build    #build or rebuild docker
+``
+
 
